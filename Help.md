@@ -26,4 +26,4 @@ To create an API key for your Production environment, repeat the above steps sta
 You will need to copy the API key and provide it in the "Configuration" dialog for the Alma Print Daemon.  Be sure you copy the correct API key for the environment you wish to use.  The Alma Print Daemon may only be run against a single environment at a time from a single workstation.
 
 ## Additional Help/Information
-For additional information for implementing the Alma Print Daemon, [cick here](https://developers.exlibrisgroup.com/blog/how-to-set-up-and-use-the-alma-print-daemon/).
+For additional information for implementing the Alma Print Daemon, [click here](https://developers.exlibrisgroup.com/blog/how-to-set-up-and-use-the-alma-print-daemon/).
