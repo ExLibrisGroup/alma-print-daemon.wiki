@@ -25,5 +25,22 @@ To create an API key for your Production environment, repeat the above steps sta
 
 You will need to copy the API key to provide it in the "Configuration" dialog for the Alma Print Daemon.  Be sure you copy the correct API key for the environment you wish to use.  The Alma Print Daemon may only be run against a single environment at a time per workstation.
 
+This version of the Alma Print Daemon may be run as a Windows application, like previous versions, or installed as a Windows Service using nssm (https://nssm.cc/).
+
+## Running as a Windows Service (requires at least version 2.0.0)
+To use as a Windows Service:
+
+1. Download and install nssm, https://nssm.cc/download.
+1. From the command line, run nssm: nssm install AlmaPrintDaemon
+1. Enter, or navigate to, the Alma Print Daemon binary in the "Path" field. eg: C:\Program Files\alma-print-daemon\alma-print-daemon.exe
+1. Enter the "Startup directory" for the application. Normally, this will be the directory in which the Alma Print Daemon resides.
+1. Enter "service" in the "Arguments" field.
+1. Enter a name for the service in the "Service name:" field. eg: AlmaPrintDaemon
+1. Click the "Details" tab.
+1. Enter any information relevant to your standards and select a "Startup type".
+1. Click the "Log on" tab.
+1. Click the "This Account" radio button, and enter a valid Account, Password, and Confirm Password.
+1. Click "Install service"
+
 ## Additional Help/Information
 For additional information about implementing the Alma Print Daemon, [click here](https://developers.exlibrisgroup.com/blog/how-to-set-up-and-use-the-alma-print-daemon/).
