@@ -46,9 +46,7 @@ To use as a Windows Service:
 To run with a single configuration file for all users:
 
 1. When running the installation package, select the "Anyone who uses this computer (all users)" radio button when prompted to "Choose Installation Options".
-1. Create a globalConfiguration.json file in the installation directory. This file should specify the directory into which you will place the global configuration file. It is specified as the "globalConfigPath" element. Example:
-`{"globalConfigPath": "c:\\APDGlobalConfiguration"}`
-The backslash character must be preceded by an escape character. 
+1. Create a globalConfiguration.json file in the installation directory. This file should specify the directory into which you will place the global configuration file. It is specified as the "globalConfigPath" element. Example:`{"globalConfigPath": "c:\\APDGlobalConfiguration"}` The backslash character must be preceded by an escape character. 
 1. All users expected to read and update the global configuration for the Alma Print Daemon must have read/write access to the directory specified as the globalConfigPath in the globalConfiguration.json file.
 1. Copy your master alma-print-config.json into the directory specified in your globalConfiguration.json file.
 1. The Alma Print Daemon will indicate that a global configuration is in use by including "Using Global Configuration" in the application's title bar.
