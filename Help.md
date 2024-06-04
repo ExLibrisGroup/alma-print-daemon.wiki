@@ -2,6 +2,10 @@
 * Introduction
 * API Keys
 * Additional Help/Information
+* Running as a Windows Service
+* Running with a Single Configuration File for All Users
+* Log Files
+
 ## Introduction
 The Alma Print Daemon is an Alma extension that helps you to automatically print letters and slips from the [Alma Print Queues](https://knowledge.exlibrisgroup.com/@api/deki/files/73678/Letters_-_The_Printout_Queue_and_Quick_Printing_in_Alma.pptx?revision=5).  With this new print daemon extension there is no need to use email based printing.  It will also automatically update itself when new versions are available for easy management and upkeep.
 ## API Keys
@@ -52,6 +56,10 @@ To run with a single configuration file for all users:
 1. The Alma Print Daemon will indicate that a global configuration is in use by including "Using Global Configuration" in the application's title bar.
 1. If the globalConfiguration.json file does not exist, or if it specifies a non-existent directory for the globalConfigPath, the Alma Print Daemon will revert to using user-specific configuration files. The absence of "Using Global Configuration" in the application's title bar indicates a user-specific configuration is in effect.
 1. Note that when the Alma Print Daemon is re-installed, its directory contents will be erased. Please backup your globalConfiguration.json file before re-installing, and restore it afterwards.
+
+## Log Files
+In a single-user configuration, log files are stored in C:\Users\USER_NAME\AppData\Roaming\alma-print-daemon, where USER_NAME is the currently logged in user id.
+In a global configuration, the log files are stored in the location specified in the globalConfiguration.json file in the installation directory.
 
 ## Additional Help/Information
 For additional information about implementing the Alma Print Daemon, [click here](https://developers.exlibrisgroup.com/blog/how-to-set-up-and-use-the-alma-print-daemon/).
