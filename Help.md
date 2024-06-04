@@ -59,6 +59,7 @@ To run with a single configuration file for all users:
 
 ## Log Files
 In a single-user configuration, log files are stored in C:\Users\USER_NAME\AppData\Roaming\alma-print-daemon, where USER_NAME is the currently logged in user id.
+
 In a global configuration, the log files are stored in the location specified in the globalConfiguration.json file in the installation directory.
 
 ## Additional Help/Information
